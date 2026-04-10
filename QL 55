@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>3D View</title>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: black;
+    }
+
+    iframe {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<iframe 
+src="https://sketchfab.com/models/9d68e2965d984a07a70bf73ac59187a6/embed?autostart=1&ui_infos=0&ui_controls=0&ui_stop=0&ui_hint=0">
+</iframe>
+
+<script>
+  // Paksa fullscreen saat klik pertama
+  document.body.addEventListener('click', function () {
+    let el = document.documentElement;
+    if (el.requestFullscreen) el.requestFullscreen();
+  });
+</script>
+
+</body>
+</html>
